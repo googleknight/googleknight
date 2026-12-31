@@ -1,56 +1,73 @@
 # Hi, I'm Shubham Mathur <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
 <p align="left">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Outfit&weight=600&size=26&pause=1000&color=7B61FF&width=800&lines=Staff+Software+Engineer+at+Civilgrid;Full-Stack+with+a+Backend+Lean;Application+Security+%26+Identity;Distributed+Systems+Enthusiast" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Outfit&weight=600&size=26&pause=1500&color=7B61FF&width=800&lines=I+love+building+things+and+travelling;Strong+opinions+on+coffee%2C+none+on+hills+vs+beaches;Lifting+weights%2C+shipping+code%2C+chasing+sunsets;Currently+converting+caffeine+into+software" alt="I love building things and travelling" /></a>
 </p>
 
 ---
 
 ### 💻 About Me
 
-I'm a full-stack engineer with a backend lean, currently a Staff Software Engineer at Civilgrid and previously at Vimeo and McKinsey. I'm drawn to problems where scale runs into real-world constraints: security, compliance, and systems that can't afford to be wrong. Most of my work is distributed systems, identity and auth, and the platforms underneath them, but I ship the frontend that sits on top when a problem needs it end to end.
+I'm a full stack engineer with 9 years of experience, and I enjoy both ends of the stack equally: the interface someone uses every day and the system that keeps it fast, safe, and correct. I like taking an unclear problem, shaping it with designers and product folks, and seeing it through to a release people can depend on.
 
-- 🏗️ **Core Philosophy**: Building architecture that is "Secure by Default" and "Resilient under Pressure."
-- 🛡️ **Focus**: Application security, identity management, and platform migrations that ship without downtime.
-- 🎓 **Research**: Published author in invisible digital image watermarking (Fragile Watermarking) at IEEE ICACCI.
-- 🌍 **Open Source**: Active contributor to projects by Stripe, Apple, Wise, and the community.
+- 🎨 **Frontend**: Accessible React interfaces, design-system components, and data-heavy screens that stay fast and easy to use.
+- ⚙️ **Backend**: APIs, background jobs, event-driven services, and legacy migrations that ship without disrupting users.
+- 🛡️ **Security and privacy**: Identity, access control, and web security, considered from the first design.
+- 🤖 **AI**: RAG assistants and LLM features with citations, guardrails, and evaluation, plus agentic development in my daily workflow.
+- 🎓 **Research**: Published at IEEE ICACCI on invisible digital image watermarking.
 
 ---
 
 ### 🛠️ Tech Stack
 
+**Frontend**
+
 <p align="left">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bun-000000?style=for-the-badge&logo=bun&logoColor=white" />
+  <img src="https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" />
+</p>
+
+**Backend and Data**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+</p>
+
+**Testing and Delivery**
+
+<p align="left">
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
 </p>
 
-**Expertise**: Application Security (SQLi / SSRF / IDOR defense, dependency triage) • Microservices • DDD • Event-Driven Architecture • Web Security (CSP/XSS) • E2E Testing • gRPC • OAuth 2.0 • Data Privacy
-**Familiar**: Go • PHP • Java • Python • Spring Boot • FastAPI • Azure • Kubernetes
+**Practices**: Design systems • Accessibility (WCAG) • Web performance • System design • Event-driven architecture • Application security • Automated testing
+
+**Also work with**: Go • Python • PHP • gRPC • RabbitMQ • Azure • Kubernetes
 
 ---
 
 ### 🌍 Open Source Contributions
 
-I thrive on giving back to the ecosystem. My contributions are live in these major projects:
+I enjoy fixing real problems in tools other developers rely on:
 
-1.  💳 **Stripe** (`stripe-cli`): [Fixed a stdio teardown race](https://github.com/stripe/stripe-cli/pull/1580) to prevent silent output truncation during plugin execution.
-2.  💳 **Stripe** (`link-cli`): [Hardened the React-Ink approval polling flow](https://github.com/stripe/link-cli/pull/95) to ensure clean exits on terminal states for spend requests.
-3.  🍎 **Apple**: [Fixed a critical XSS vulnerability](https://github.com/apple/password-manager-resources/pull/1019) in the `password-manager-resources` to improve web security standards.
-4.  🏦 **Wise**: [Fixed a data-loss bug](https://github.com/transferwise/pipelinewise/pull/1263) in `pipelinewise` related to MySQL binlog filename comparisons.
-5.  📝 **Reactive Resume**: [Resolved a UI crash](https://github.com/AmruthPillai/Reactive-Resume/pull/1978) in the profile picture editor for one of the most popular open-source resume builders.
+1.  🍎 **Apple** (`password-manager-resources`): [Fixed an XSS vulnerability](https://github.com/apple/password-manager-resources/pull/1019) in HTML generation.
+2.  💳 **Stripe** (`link-cli`): [Hardened the React Ink approval polling flow](https://github.com/stripe/link-cli/pull/95) so it exits cleanly on every terminal state.
+3.  🏦 **Wise** (`pipelinewise`): [Fixed a data-loss bug](https://github.com/transferwise/pipelinewise/pull/1263) in MySQL binlog filename comparison.
+4.  📝 **Reactive Resume**: [Resolved a UI crash](https://github.com/AmruthPillai/Reactive-Resume/pull/1978) in the profile picture editor.
+5.  💳 **Stripe** (`stripe-cli`, in review): [Fix for a stdio teardown race](https://github.com/stripe/stripe-cli/pull/1580) that cuts off plugin output.
 
 ---
 
@@ -73,7 +90,6 @@ I thrive on giving back to the ecosystem. My contributions are live in these maj
 ### 📫 Connect & Explore
 
 <p align="center">
-  <a href="https://googleknight.github.io"><img src="https://img.shields.io/badge/Personal_Portfolio-FF4B4B?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/shubham-mathur-biz/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:shubham.mathur.wrk@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
